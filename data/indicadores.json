@@ -1,55 +1,55 @@
 {
   "trm": {
-    "valor": 3490.6,
-    "anterior": 3495.77,
-    "actualizado": "2026-12-02T04:57:23-05:00"
+    "valor": 3468.37,
+    "anterior": 3490.6,
+    "actualizado": "2026-12-03T09:19:26-05:00"
   },
   "bitcoin": {
-    "valor": 59646.0,
-    "anterior": 60957.7821,
-    "actualizado": "2026-12-02T04:57:23-05:00"
+    "valor": 53016.0,
+    "anterior": 59372.6238,
+    "actualizado": "2026-12-03T09:19:26-05:00"
   },
   "wti": {
-    "valor": 87.36,
-    "anterior": 83.68,
-    "actualizado": "2026-12-02T04:57:23-05:00"
+    "valor": 84.96,
+    "anterior": 82.4,
+    "actualizado": "2026-12-03T09:19:26-05:00"
   },
   "oro": {
-    "valor": 3649.5,
-    "anterior": 3535.8,
-    "actualizado": "2026-12-02T04:57:23-05:00"
+    "valor": 3768.9,
+    "anterior": 3665.8,
+    "actualizado": "2026-12-03T09:19:26-05:00"
   },
   "cafe": {
-    "valor": 276.95,
-    "anterior": 275.65,
-    "actualizado": "2026-12-02T04:57:23-05:00"
+    "valor": 271.6,
+    "anterior": 272.7,
+    "actualizado": "2026-12-03T09:19:26-05:00"
   },
   "colcap": {
-    "valor": 2421.1,
-    "anterior": 2419.1,
-    "actualizado": "2026-12-02T04:57:23-05:00",
+    "valor": 2361.92,
+    "anterior": 2421.1,
+    "actualizado": "2026-12-03T09:19:26-05:00",
     "fuente": "larepublica"
   },
   "usura": {
     "valor": 29.27,
     "anterior": 28.34,
-    "actualizado": "2026-12-02T04:57:23-05:00",
+    "actualizado": "2026-12-03T09:19:26-05:00",
     "fuente": "larepublica"
   },
   "dtf": {
     "valor": 10.7,
     "anterior": 10.729999999999999,
-    "actualizado": "2026-12-02T04:57:23-05:00",
+    "actualizado": "2026-12-03T09:19:26-05:00",
     "fuente": "larepublica"
   },
   "uvr": {
-    "valor": 421.7,
-    "anterior": 421.67,
-    "actualizado": "2026-12-02T04:57:23-05:00",
+    "valor": 421.73,
+    "anterior": 421.70000000000005,
+    "actualizado": "2026-12-03T09:19:26-05:00",
     "fuente": "larepublica"
   },
   "_meta": {
-    "generado": "2026-12-02T04:57:23-05:00",
+    "generado": "2026-12-03T09:19:26-05:00",
     "fuentes_fallidas": []
   }
 }
