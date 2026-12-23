@@ -2,54 +2,57 @@
   "trm": {
     "valor": 3472.7,
     "anterior": 3405.82,
-    "actualizado": "2026-12-22T18:38:13-05:00"
+    "actualizado": "2026-12-22T18:38:13-05:00",
+    "obsoleto": true
   },
   "bitcoin": {
-    "valor": 48174.0,
-    "anterior": 44920.6667,
-    "actualizado": "2026-12-22T18:38:13-05:00"
+    "valor": 46899.0,
+    "anterior": 45160.0623,
+    "actualizado": "2026-12-23T13:32:14-05:00"
   },
   "wti": {
-    "valor": 84.27,
+    "valor": 81.25,
     "anterior": 81.51,
-    "actualizado": "2026-12-22T18:38:13-05:00"
+    "actualizado": "2026-12-23T13:32:14-05:00"
   },
   "oro": {
-    "valor": 3620.4,
-    "anterior": 3734.6,
-    "actualizado": "2026-12-22T18:38:13-05:00"
+    "valor": 3620.1,
+    "anterior": 3677.9,
+    "actualizado": "2026-12-23T13:32:14-05:00"
   },
   "cafe": {
-    "valor": 282.05,
-    "anterior": 289.1,
-    "actualizado": "2026-12-22T18:38:13-05:00"
+    "valor": 294.25,
+    "anterior": 294.3,
+    "actualizado": "2026-12-23T13:32:14-05:00"
   },
   "colcap": {
-    "valor": 2329.42,
-    "anterior": 2315.14,
-    "actualizado": "2026-12-22T18:38:13-05:00",
+    "valor": 2328.7,
+    "anterior": 2329.4199999999996,
+    "actualizado": "2026-12-23T13:32:14-05:00",
     "fuente": "larepublica"
   },
   "usura": {
     "valor": 29.27,
     "anterior": 28.34,
-    "actualizado": "2026-12-22T18:38:13-05:00",
+    "actualizado": "2026-12-23T13:32:14-05:00",
     "fuente": "larepublica"
   },
   "dtf": {
     "valor": 11.04,
     "anterior": 10.79,
-    "actualizado": "2026-12-22T18:38:13-05:00",
+    "actualizado": "2026-12-23T13:32:14-05:00",
     "fuente": "larepublica"
   },
   "uvr": {
-    "valor": 422.42,
-    "anterior": 422.37,
-    "actualizado": "2026-12-22T18:38:13-05:00",
+    "valor": 422.47,
+    "anterior": 422.42,
+    "actualizado": "2026-12-23T13:32:14-05:00",
     "fuente": "larepublica"
   },
   "_meta": {
-    "generado": "2026-12-22T18:38:13-05:00",
-    "fuentes_fallidas": []
+    "generado": "2026-12-23T13:32:14-05:00",
+    "fuentes_fallidas": [
+      "trm"
+    ]
   }
 }
