@@ -1,55 +1,55 @@
 {
   "trm": {
-    "valor": 3386.6,
-    "anterior": 3450.9,
-    "actualizado": "2026-12-25T18:15:44-05:00"
+    "valor": 3406.91,
+    "anterior": 3386.6,
+    "actualizado": "2026-12-28T16:53:25-05:00"
   },
   "bitcoin": {
-    "valor": 49988.0,
-    "anterior": 49111.1321,
-    "actualizado": "2026-12-25T18:15:44-05:00"
+    "valor": 48650.0,
+    "anterior": 49583.3421,
+    "actualizado": "2026-12-28T16:53:25-05:00"
   },
   "wti": {
-    "valor": 80.93,
-    "anterior": 81.94,
-    "actualizado": "2026-12-25T18:15:44-05:00"
+    "valor": 80.11,
+    "anterior": 84.34,
+    "actualizado": "2026-12-28T16:53:25-05:00"
   },
   "oro": {
-    "valor": 3646.7,
-    "anterior": 3635.9,
-    "actualizado": "2026-12-25T18:15:44-05:00"
+    "valor": 3606.2,
+    "anterior": 3607.3,
+    "actualizado": "2026-12-28T16:53:25-05:00"
   },
   "cafe": {
-    "valor": 293.15,
-    "anterior": 286.35,
-    "actualizado": "2026-12-25T18:15:44-05:00"
+    "valor": 287.6,
+    "anterior": 280.4,
+    "actualizado": "2026-12-28T16:53:25-05:00"
   },
   "colcap": {
-    "valor": 2340.19,
-    "anterior": 2316.43,
-    "actualizado": "2026-12-25T18:15:44-05:00",
+    "valor": 2326.46,
+    "anterior": 2340.19,
+    "actualizado": "2026-12-28T16:53:25-05:00",
     "fuente": "larepublica"
   },
   "usura": {
     "valor": 29.27,
     "anterior": 28.34,
-    "actualizado": "2026-12-25T18:15:44-05:00",
+    "actualizado": "2026-12-28T16:53:25-05:00",
     "fuente": "larepublica"
   },
   "dtf": {
-    "valor": 11.04,
-    "anterior": 10.79,
-    "actualizado": "2026-12-25T18:15:44-05:00",
+    "valor": 11.3,
+    "anterior": 11.040000000000001,
+    "actualizado": "2026-12-28T16:53:25-05:00",
     "fuente": "larepublica"
   },
   "uvr": {
-    "valor": 422.57,
-    "anterior": 422.52,
-    "actualizado": "2026-12-25T18:15:44-05:00",
+    "valor": 422.72,
+    "anterior": 422.67,
+    "actualizado": "2026-12-28T16:53:25-05:00",
     "fuente": "larepublica"
   },
   "_meta": {
-    "generado": "2026-12-25T18:15:44-05:00",
+    "generado": "2026-12-28T16:53:25-05:00",
     "fuentes_fallidas": []
   }
 }
