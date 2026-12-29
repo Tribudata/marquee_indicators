@@ -2,54 +2,54 @@
   "trm": {
     "valor": 3406.91,
     "anterior": 3386.6,
-    "actualizado": "2026-12-28T23:06:00-05:00"
+    "actualizado": "2026-12-29T14:30:26-05:00"
   },
   "bitcoin": {
-    "valor": 49133.0,
-    "anterior": 48511.3414,
-    "actualizado": "2026-12-28T23:06:00-05:00"
+    "valor": 47731.0,
+    "anterior": 48499.587,
+    "actualizado": "2026-12-29T14:30:26-05:00"
   },
   "wti": {
-    "valor": 80.87,
-    "anterior": 84.34,
-    "actualizado": "2026-12-28T23:06:00-05:00"
+    "valor": 78.8,
+    "anterior": 81.29,
+    "actualizado": "2026-12-29T14:30:26-05:00"
   },
   "oro": {
-    "valor": 3626.1,
-    "anterior": 3607.3,
-    "actualizado": "2026-12-28T23:06:00-05:00"
+    "valor": 3556.0,
+    "anterior": 3618.6,
+    "actualizado": "2026-12-29T14:30:26-05:00"
   },
   "cafe": {
-    "valor": 287.6,
-    "anterior": 280.4,
-    "actualizado": "2026-12-28T23:06:00-05:00"
+    "valor": 282.05,
+    "anterior": 295.45,
+    "actualizado": "2026-12-29T14:30:26-05:00"
   },
   "colcap": {
-    "valor": 2326.46,
-    "anterior": 2340.19,
-    "actualizado": "2026-12-28T23:06:00-05:00",
+    "valor": 2328.88,
+    "anterior": 2326.46,
+    "actualizado": "2026-12-29T14:30:26-05:00",
     "fuente": "larepublica"
   },
   "usura": {
     "valor": 29.27,
     "anterior": 28.34,
-    "actualizado": "2026-12-28T23:06:00-05:00",
+    "actualizado": "2026-12-29T14:30:26-05:00",
     "fuente": "larepublica"
   },
   "dtf": {
     "valor": 11.3,
     "anterior": 11.040000000000001,
-    "actualizado": "2026-12-28T23:06:00-05:00",
+    "actualizado": "2026-12-29T14:30:26-05:00",
     "fuente": "larepublica"
   },
   "uvr": {
-    "valor": 422.72,
-    "anterior": 422.67,
-    "actualizado": "2026-12-28T23:06:00-05:00",
+    "valor": 422.77,
+    "anterior": 422.71999999999997,
+    "actualizado": "2026-12-29T14:30:26-05:00",
     "fuente": "larepublica"
   },
   "_meta": {
-    "generado": "2026-12-28T23:06:00-05:00",
+    "generado": "2026-12-29T14:30:26-05:00",
     "fuentes_fallidas": []
   }
 }
