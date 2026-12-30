@@ -2,54 +2,54 @@
   "trm": {
     "valor": 3419.64,
     "anterior": 3406.91,
-    "actualizado": "2026-12-29T20:05:59-05:00"
+    "actualizado": "2026-12-30T13:56:21-05:00"
   },
   "bitcoin": {
-    "valor": 48023.0,
-    "anterior": 48853.3192,
-    "actualizado": "2026-12-29T20:05:59-05:00"
+    "valor": 48343.0,
+    "anterior": 47903.6132,
+    "actualizado": "2026-12-30T13:56:21-05:00"
   },
   "wti": {
-    "valor": 78.77,
+    "valor": 76.98,
     "anterior": 81.29,
-    "actualizado": "2026-12-29T20:05:59-05:00"
+    "actualizado": "2026-12-30T13:56:21-05:00"
   },
   "oro": {
-    "valor": 3560.4,
+    "valor": 3528.6,
     "anterior": 3618.6,
-    "actualizado": "2026-12-29T20:05:59-05:00"
+    "actualizado": "2026-12-30T13:56:21-05:00"
   },
   "cafe": {
-    "valor": 282.05,
+    "valor": 283.6,
     "anterior": 295.45,
-    "actualizado": "2026-12-29T20:05:59-05:00"
+    "actualizado": "2026-12-30T13:56:21-05:00"
   },
   "colcap": {
-    "valor": 2318.53,
-    "anterior": 2326.46,
-    "actualizado": "2026-12-29T20:05:59-05:00",
+    "valor": 2342.77,
+    "anterior": 2318.53,
+    "actualizado": "2026-12-30T13:56:21-05:00",
     "fuente": "larepublica"
   },
   "usura": {
     "valor": 29.27,
     "anterior": 28.34,
-    "actualizado": "2026-12-29T20:05:59-05:00",
+    "actualizado": "2026-12-30T13:56:21-05:00",
     "fuente": "larepublica"
   },
   "dtf": {
     "valor": 11.3,
     "anterior": 11.040000000000001,
-    "actualizado": "2026-12-29T20:05:59-05:00",
+    "actualizado": "2026-12-30T13:56:21-05:00",
     "fuente": "larepublica"
   },
   "uvr": {
-    "valor": 422.77,
-    "anterior": 422.71999999999997,
-    "actualizado": "2026-12-29T20:05:59-05:00",
+    "valor": 422.82,
+    "anterior": 422.77,
+    "actualizado": "2026-12-30T13:56:21-05:00",
     "fuente": "larepublica"
   },
   "_meta": {
-    "generado": "2026-12-29T20:05:59-05:00",
+    "generado": "2026-12-30T13:56:21-05:00",
     "fuentes_fallidas": []
   }
 }
